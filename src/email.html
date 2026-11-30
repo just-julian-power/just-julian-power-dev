@@ -1,0 +1,147 @@
+<!doctype html>
+<html>
+
+<head>
+    <title>{{ .Campaign.Subject }}</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+    <base target="_blank">
+
+    <style>
+        @import url('https://cdn.jsdelivr.net/npm/@fontsource/libre-barcode-128-text@5.3.0/index.css');
+        @import url('https://cdn.jsdelivr.net/npm/@fontsource-variable/montserrat@5.3.0/index.css');
+
+        :root {
+            --primary: #dcdbd7;
+            --secondary: #1D1C24;
+            font-size: 115%;
+        }
+
+        #email-heading {
+            font-family: "libre barcode 128 text";
+            font-size: xxx-large;
+            font-weight: bold;
+            text-align: center;
+            text-transform: lowercase;
+            line-height: 200%;
+        }
+
+        body {
+            background-color: var(--primary);
+            font-family: 'montserrat', 'Segoe UI', Helvetica, sans-serif;
+            font-size: 15px;
+            line-height: 26px;
+            margin: 0;
+            color: var(--secondary);
+
+        }
+
+        pre {
+            padding: 2px;
+        }
+
+        table {
+            width: 100%;
+            border: 1px solid var(--secondary);
+        }
+
+        table td {
+            border-color: var(--secondary);
+            padding: 5px;
+        }
+
+        .wrap {
+            padding: 30px;
+            max-width: 525px;
+            margin: 0 auto;
+            border-radius: 2px;
+            border-style: solid;
+            border-width: 2px;
+            border-color: var(--secondary)
+        }
+
+        .button {
+            border-radius: 3px;
+            text-decoration: none !important;
+            color: var(--secondary) !important;
+            font-weight: bold;
+            padding: 10px 30px;
+            display: inline-block;
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 12px;
+            color: var(--secondary);
+        }
+
+        .footer a {
+            margin-right: 5px;
+        }
+
+        .gutter {
+            padding: 30px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        a {
+            color: var(--secondary);
+        }
+
+        @media screen and (max-width: 600px) {
+            #email-heading {
+                font-size: 36px !important;
+            }
+
+            .wrap {
+                max-width: auto !important;
+            }
+
+            .gutter {
+                padding: 10px !important;
+            }
+        }
+
+        #logo-container {
+            margin:auto;
+            width: 200px;
+        }
+
+        #logo {
+            fill:var(--secondary);
+            width:100%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="gutter">&nbsp;</div>
+    <div id="logo-container">
+        <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48">
+            <title>Logo-Icon.svg</title>
+            <g id="MAIN">
+                <path id="logo"
+                    d="M19.98 30.74 L19.98 11.45 L29.11 11.45 L29.11 26.19 C29.11 29.89 28.13 32.55 26.64 34.13 C25.17 35.7 22.71 36.49 19.26 36.49 L18.58 36.49 C18.36 36.49 17.96 36.41 17.69 36.4 C18.47 35.8 19.18 35.17 19.5 34.38 C19.82 33.59 19.98 32.38 19.98 30.74 Z M30.82 11.5 C30.96 11.48 31.11 11.46 31.27 11.46 L31.98 11.46 C34.73 11.46 35.57 11.95 36.85 13.12 C38.13 14.29 38.78 16.11 38.78 18.57 C38.78 21.03 38.13 22.87 36.82 24.05 C35.52 25.23 34.69 25.93 31.98 25.93 L31.27 25.93 C31.11 25.93 30.96 25.91 30.82 25.89 L30.82 11.52 Z M10.58 28.8 C11.49 27.9 12.56 27.45 13.79 27.45 C15.02 27.45 16.02 27.9 16.91 28.8 C17.82 29.7 18.27 30.77 18.27 32.02 C18.27 33.27 17.82 34.33 16.94 35.24 C16.05 36.12 15 36.56 13.79 36.56 C12.58 36.56 11.45 36.12 10.55 35.24 C9.66 34.34 9.22 33.27 9.22 32.02 C9.22 30.78 9.67 29.71 10.58 28.8 Z"/>
+            </g>
+        </svg>
+    </div>
+    <div id="email-heading">{{ .Campaign.Subject }}</div>
+    <div class="wrap">
+        {{ template "content" . }}
+    </div>
+
+    <div class="footer">
+        <p>
+            <a href="{{ UnsubscribeURL }}">{{ L.T "email.unsub" }}</a>
+            &nbsp;&nbsp;
+            <a href="{{ MessageURL }}">{{ L.T "email.viewInBrowser" }}</a>
+        </p>
+    </div>
+    <div class="gutter">&nbsp;{{ TrackView }}</div>
+</body>
+
+</html>
