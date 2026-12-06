@@ -16,6 +16,17 @@
 3. Update: update the public site repository
 
 
-# Potential Architectures
+## Potential Architectures
+
 - Do all of this using a single executable. Obfuscated, have to worry about a build system maybe to keep it all together.
 - Create several executables and use a central shell script to do the actual build. Much more versatile for compiling the information into different file types.
+
+## 11-29-26
+
+- We switching to pure javascript because why am i learning another language for this
+
+
+
+## 12-6-26 temporarily we are going to use an existing SSG because i am LAZY
+
+- Time to learn zola!
