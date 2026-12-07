@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>home on just julian power</title>
+		<link>http://localhost:1313/</link>
+		<description>Recent content in home on just julian power</description>
+		<generator>Hugo</generator>
+		<language>en-US</language>
+		
+		
+		
+			<copyright>Copyright © 2026, julian power.</copyright>
+		
+		
+			<lastBuildDate>Sun, 06 Dec 2026 18:55:33 -0500</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>about this website</title>
+				<link>http://localhost:1313/about-website/</link>
+				<pubDate>Sun, 06 Dec 2026 18:55:33 -0500</pubDate>
+				<guid>http://localhost:1313/about-website/</guid>
+				<description>&lt;p&gt;This website was made with hugo using the &lt;a href=&#34;https://github.com/janraasch/hugo-bearblog/&#34;&gt;hugo bear blog&lt;/a&gt; theme, which is a premade theme inspired by bear-blog.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;hugo&#34;&gt;Hugo&lt;/h2&gt;&#xA;&lt;p&gt;Website: &lt;a href=&#34;https://gohugo.io&#34;&gt;https://gohugo.io&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Written in Go, Hugo is an open-source static site generator available under the &lt;a href=&#34;https://github.com/gohugoio/hugo/blob/master/LICENSE&#34;&gt;Apache Licence 2.0.&lt;/a&gt; Hugo supports TOML, YAML, and JSON data file types, Markdown and HTML content files, and uses shortcodes to add rich content. Other notable features are taxonomies, multilingual mode, image processing, custom output formats, HTML/CSS/JS minification, and support for Sass SCSS workflows.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
