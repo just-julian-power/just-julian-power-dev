@@ -25,8 +25,11 @@
 
 - We switching to pure javascript because why am i learning another language for this
 
-
-
 ## 12-6-26 temporarily we are going to use an existing SSG because i am LAZY
 
 - Time to learn zola!
+- Time to learn hugo again!
+
+## 12-09-26
+
+- actually its 11ty time!

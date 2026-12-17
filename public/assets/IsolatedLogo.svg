@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 1000 500" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-1050,-250)">
+        <g id="Isolated" transform="matrix(1,0,0,1,0,250)">
+            <rect x="1050" y="0" width="1000" height="500" style="fill:none;"/>
+            <g transform="matrix(1.63568,0,0,1.63568,735.059178,-567.839986)">
+                <g transform="matrix(4.021758,0,0,4.021758,-593.63977,-1243.281986)">
+                    <text kerning="0" x="198.75px" y="431.25px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;font-kerning:none;">julian</text>
+                </g>
+                <g transform="matrix(4.021758,0,0,4.021758,-549.763345,-1121.503815)">
+                    <text kerning="0" x="198.75px" y="431.25px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;font-kerning:none;">power</text>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

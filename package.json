@@ -1,0 +1,26 @@
+{
+  "name": "just-julian-power-dev",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "npx @11ty/eleventy --input src --output public",
+    "serve": "npx @11ty/eleventy --input src --output public --serve"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/just-julian-power/just-julian-power-dev.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/just-julian-power/just-julian-power-dev/issues"
+  },
+  "homepage": "https://github.com/just-julian-power/just-julian-power-dev#readme",
+  "dependencies": {
+    "@11ty/eleventy": "^3.1.8"
+  }
+}
