@@ -12,10 +12,6 @@ header {
 }
 
 
-h1,h2 {
-    text-align: center;
-}
-
 #logo {
     max-width: 96px;
     width: 90%;
@@ -23,7 +19,7 @@ h1,h2 {
 }
 
 h1, h2, h3, h4 {
-    margin-top: 0px;
+    margin-top: 8px;
     margin-bottom: 4px;
 }
 

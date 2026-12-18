@@ -1,5 +1,5 @@
 ---
-title: learning hub
+title: blog
 layout: list.liquid
 ---
 

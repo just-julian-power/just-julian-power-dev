@@ -1,0 +1,10 @@
+---
+layout: base_layout.liquid
+---
+
+{% assign fallback_url = back_url | default: "/blog/" %}
+<a href="{{ fallback_url }}" class="back-link">← Back to posts</a>
+
+<h1>{{title}}</h1>
+<em>{{ date | date: '%Y-%m-%d' }}</em>
+{{ content }}
