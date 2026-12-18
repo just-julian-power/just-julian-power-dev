@@ -1,6 +1,6 @@
 ---
 title: social hub
-layout: base_layout.njk
+layout: base_layout.liquid
 ---
 
 ## my music

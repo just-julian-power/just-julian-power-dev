@@ -1,5 +1,5 @@
 ---
-layout: base_layout.njk
+layout: base_layout.liquid
 title: home page
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: events
-layout: base_layout.njk
+layout: base_layout.liquid
 ---
 
 **i like to organize events in my community. they are usually planned in advance season by season, and outlined on this page.**

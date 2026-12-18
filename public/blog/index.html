@@ -1,0 +1,110 @@
+
+
+
+
+<!doctype html>
+<html lang="en">
+  <head> <!--in alphabetical order because im NUTS-->
+
+    <!-- Important meta tags -->
+    <meta charset="utf-8">
+    <meta name="description"        content="" />
+    <meta name="viewport"           content="width=device-width, initial-scale=1.0"> <!--this makes sure the content scales properly-->
+    <meta property="og:type"        content="website" />
+    <meta property="og:site_name"   content="" />
+    <meta property="og:title"       content="learning hub" />
+    <meta property="og:description" content="" />
+    <meta property="og:url"         content="/blog/" />
+
+    <link rel="canonical" href="/blog/" />
+    <link rel="stylesheet" href="/assets/global.css">
+
+    <title>
+        learning hub
+
+        
+            | 
+        
+
+    </title>
+
+  </head>
+  <body>
+
+    <header>
+        <a href="/"><img id="logo" src="/assets/IsolatedLogo.svg"></a>
+        <hr>
+        <nav>
+            <a class="nav-link" href="/"> home </a>
+            <a class="nav-link" href="/about/"> about </a>
+            <a class="nav-link" href="/socials/"> socials </a>
+            <a class="nav-link" href="/events/"> events </a>
+            <a class="nav-link" href="/blog/"> blog </a>
+            <a class="nav-link" href="/toolList/"> tools and toys </a>
+        </nav>
+    </header>
+
+    <article>
+        <p>here are a series of articles that are a reference for things i find useful. you can browse through them by date, or filter by category</p>
+
+
+<div aria-label="Filter posts by category">
+    filter (requires javascript):
+  <button class="filter-btn active" data-filter="all">All</button>
+  
+    <button class="filter-btn" data-filter="web">
+      web
+    </button>
+  
+</div>
+
+<ul class="post-list">
+  
+    <li>
+      <a href="/blog/posts/thisWebsite/">
+        <strong>THIS WEBSITE</strong></a>
+
+        
+            (category: web)
+        
+
+        
+        <time datetime="2026-12-16">
+          December 16, 2026
+        </time>
+        
+    </li>
+  
+</ul>
+
+<script>
+  const filterButtons = document.querySelectorAll('.filter-btn');
+  const postItems = document.querySelectorAll('.post-item');
+
+  filterButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const selected = btn.dataset.filter;
+
+      filterButtons.forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      postItems.forEach((item) => {
+        if (selected === 'all' || item.dataset.category === selected) {
+          item.hidden = false;
+        } else {
+          item.hidden = true;
+        }
+      });
+    });
+  });
+</script>
+
+    </article>
+
+    <footer>
+        <small>&copy; 2026 Julian power. All rights reserved.</small>
+        <a>{CONTACT PAGE LINK}</a>
+    </footer>
+
+  </body>
+</html>

@@ -1,0 +1,58 @@
+---
+layout: base_layout.liquid
+---
+{{ content }}
+
+{%- comment -%} Gather unique categories from the posts collection {%- endcomment -%}
+{% assign categories = collections.posts | map: "data" | map: "category" | uniq | compact | sort %}
+
+<div aria-label="Filter posts by category">
+    filter (requires javascript):
+  <button class="filter-btn active" data-filter="all">All</button>
+  {% for cat in categories %}
+    <button class="filter-btn" data-filter="{{ cat | slugify }}">
+      {{ cat }}
+    </button>
+  {% endfor %}
+</div>
+
+<ul class="post-list">
+  {% for post in collections.posts reversed %}
+    <li>
+      <a href="{{ post.url }}">
+        <strong>{{ post.data.title | default: post.fileSlug }}</strong></a>
+
+        {% if post.data.category %}
+            (category: {{ post.data.category }})
+        {% endif %}
+
+        {% if post.date %}
+        <time datetime="{{ post.date | date: '%Y-%m-%d' }}">
+          {{ post.date | date: "%B %e, %Y" }}
+        </time>
+        {% endif %}
+    </li>
+  {% endfor %}
+</ul>
+
+<script>
+  const filterButtons = document.querySelectorAll('.filter-btn');
+  const postItems = document.querySelectorAll('.post-item');
+
+  filterButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const selected = btn.dataset.filter;
+
+      filterButtons.forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      postItems.forEach((item) => {
+        if (selected === 'all' || item.dataset.category === selected) {
+          item.hidden = false;
+        } else {
+          item.hidden = true;
+        }
+      });
+    });
+  });
+</script>
