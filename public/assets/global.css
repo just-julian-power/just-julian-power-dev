@@ -4,6 +4,7 @@
     --background: light-dark(#ffffff, #000000);
     --primary: light-dark(#000000, #ffffff);
     --secondary: light-dark(#222222, #cccccc);
+    font-size: 125%;
 
 }
 
@@ -18,14 +19,13 @@ header {
     margin: auto;
 }
 
-h1, h2, h3, h4 {
-    margin-top: 8px;
-    margin-bottom: 4px;
+h1 {
+    text-align: center;
 }
-
 p {
     margin-top: 16px;
     margin-bottom: 32px;
+    margin-left: 16px;
 }
 
 nav {
@@ -69,6 +69,11 @@ a {
 }
 a:visited {
     color: var(--primary);
+}
+
+a:hover {
+    color: var(--background);
+    background-color: var(--primary);
 }
 .nav-link {
     margin-left: 8px;
